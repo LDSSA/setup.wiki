@@ -39,4 +39,6 @@ bash run-jupyter-notebook.sh
 Note that the first time you run this, it will take a LONG time because it has to download
 basically an entire operating system.
 
-When the command completes, you will get a link that you can copy-paste into your notebook.
+When the command completes, you will get a link that you can copy-paste into your browser that
+should take you directly to the root of this repo where you can now run the `Verify great success`
+notebook.
